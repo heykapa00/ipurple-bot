@@ -24,11 +24,6 @@
     "url": "https://ipurple.eu/gb/kpop/browse-kpop-artist/boy-groups/bts/bts-tote-bag-arirang-in-japan-13042-.html",
     "in_stock": false
   },
-  "13034": {
-    "name": "[PRE-ORDER] BTS - Long Sleeve Layered T-Shirt (Black) ['ARIRANG' in Japan] [13034]",
-    "url": "https://ipurple.eu/gb/kpop/browse-kpop-artist/boy-groups/bts/bts-long-sleeve-layered-t-shirt-black-arirang-in-japan-13034-.html",
-    "in_stock": false
-  },
   "13033": {
     "name": "[PRE-ORDER] BTS - Hoodie (Blue) ['ARIRANG' in Japan] [13033]",
     "url": "https://ipurple.eu/gb/kpop/browse-kpop-artist/boy-groups/bts/bts-hoodie-blue-arirang-in-japan-13033-.html",
@@ -44,19 +39,9 @@
     "url": "https://ipurple.eu/gb/kpop/browse-kpop-artist/boy-groups/bts/bts-t-shirt-japan-black-arirang-in-japan-13029-.html",
     "in_stock": true
   },
-  "13028": {
-    "name": "[PRE-ORDER] BTS - Metal Charm ['ARIRANG' in Japan] [13028]",
-    "url": "https://ipurple.eu/gb/kpop/browse-kpop-artist/boy-groups/bts/bts-metal-charm-arirang-in-japan-13028-.html",
-    "in_stock": false
-  },
   "13027": {
     "name": "[PRE-ORDER] BTS - Metal Keyring ['ARIRANG' in Japan] [13027]",
     "url": "https://ipurple.eu/gb/kpop/browse-kpop-artist/boy-groups/bts/bts-metal-keyring-arirang-in-japan-13027-.html",
-    "in_stock": true
-  },
-  "13026": {
-    "name": "[PRE-ORDER] BTS - Strap Keyring ['ARIRANG' in Japan] [13026]",
-    "url": "https://ipurple.eu/gb/kpop/browse-kpop-artist/boy-groups/bts/bts-strap-keyring-arirang-in-japan-13026-.html",
     "in_stock": true
   },
   "12806": {
@@ -309,6 +294,11 @@
     "url": "https://ipurple.eu/gb/kpop/browse-kpop-artist/boy-groups/bts/bts-arirang-9381-.html",
     "in_stock": true
   },
+  "13028": {
+    "name": "[PRE-ORDER] BTS - Metal Charm ['ARIRANG' in Japan] [13028]",
+    "url": "https://ipurple.eu/gb/kpop/browse-kpop-artist/boy-groups/bts/bts-metal-charm-arirang-in-japan-13028-.html",
+    "in_stock": true
+  },
   "10246": {
     "name": "BTS - BTS x MU:DS Hair Pin [Arirang] [10246]",
     "url": "https://ipurple.eu/gb/kpop/browse-kpop-artist/boy-groups/bts/-lastbts-bts-x-muds-hair-pin-arirang-10246-.html",
@@ -329,15 +319,25 @@
     "url": "https://ipurple.eu/gb/kpop/browse-kpop-artist/boy-groups/bts/bts-long-sleeve-crop-t-shirt-off-white-arirang-in-japan-13035-.html",
     "in_stock": true
   },
+  "13034": {
+    "name": "[PRE-ORDER] BTS - Long Sleeve Layered T-Shirt (Black) ['ARIRANG' in Japan] [13034]",
+    "url": "https://ipurple.eu/gb/kpop/browse-kpop-artist/boy-groups/bts/bts-long-sleeve-layered-t-shirt-black-arirang-in-japan-13034-.html",
+    "in_stock": true
+  },
   "13031": {
     "name": "[PRE-ORDER] BTS - T-Shirt Japan (Blue) ['ARIRANG' in Japan] [13031]",
     "url": "https://ipurple.eu/gb/kpop/browse-kpop-artist/boy-groups/bts/bts-t-shirt-japan-blue-arirang-in-japan-13031-.html",
-    "in_stock": false
+    "in_stock": true
   },
   "13030": {
     "name": "[PRE-ORDER] BTS - T-Shirt Japan (White) ['ARIRANG' in Japan] [13030]",
     "url": "https://ipurple.eu/gb/kpop/browse-kpop-artist/boy-groups/bts/bts-t-shirt-japan-white-arirang-in-japan-13030-.html",
-    "in_stock": false
+    "in_stock": true
+  },
+  "13026": {
+    "name": "[PRE-ORDER] BTS - Strap Keyring ['ARIRANG' in Japan] [13026]",
+    "url": "https://ipurple.eu/gb/kpop/browse-kpop-artist/boy-groups/bts/bts-strap-keyring-arirang-in-japan-13026-.html",
+    "in_stock": true
   },
   "13023": {
     "name": "[PRE-ORDER] BTS - Tour Jersey Japan ['ARIRANG' in Japan] [13023]",
